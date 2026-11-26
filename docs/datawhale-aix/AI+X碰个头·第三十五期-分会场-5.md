@@ -1,19 +1,3 @@
-
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_0.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_2.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_3.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_4.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_5.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_6.png)
-
-![](img/33120a7fa67ebbe1a8f29971955a6cfb_8.png)
-
 # AI+X碰个头·第三十五期：分会场-5：AI与文学数学交叉实践
 
 👋 本节课我们将学习人工智能在文学创作与数学研究中的实际应用，重点了解大语言模型在写作中的边界，以及出版流程和形式化验证的基础知识。
